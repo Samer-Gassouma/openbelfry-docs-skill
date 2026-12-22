@@ -116,6 +116,8 @@ else if (section === 'ping') view = <PingView />
 
 ## 4:45–5:30 — Final verification
 
+Back at the workspace root:
+
 ```bash
 cd server/services/onboarding
 pytest tests/test_ping.py
@@ -129,7 +131,7 @@ npm run build
 
 ## 5:30–6:15 — Clean PR
 
-**Screen:** two terminals; `git status` in each repo.
+**Screen:** a new terminal at the workspace root.
 
 ```bash
 cd server

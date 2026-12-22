@@ -6,12 +6,12 @@ Verified against the real `open-belfry/server` and `open-belfry/chat` sources, d
 
 | File | Purpose | Size |
 |---|---|---|
-| `ARCHITECTURE.md` | System map, hosts/ports, stores, auth, E2EE format 3 | ~1.1k words, <2k tokens |
-| `CONTRIBUTING.md` | Prereqs, local setup, endpoint/UI recipes, verification, PR rules | ~1.1k words |
-| `SKILL.md` | Portable agent skill: map, commands, invariants, 3 recipes | ~900 words |
-| `AGENTS.md` | Drop-in repo-root instructions for coding agents | ~430 words |
-| `VIDEO_CONTRIBUTOR_SCRIPT.md` | 6-minute Fedora screen-recording walkthrough | ~620 words |
-| `README.md` | This index and drop-in instructions | ~350 words |
+| `ARCHITECTURE.md` | System map, hosts/ports, stores, auth, E2EE format 3 | ~900 words, <2k est. tokens |
+| `CONTRIBUTING.md` | Prereqs, local setup, endpoint/UI recipes, verification, PR rules | ~1,040 words |
+| `SKILL.md` | Portable agent skill: map, commands, invariants, 3 recipes | ~870 words |
+| `AGENTS.md` | Drop-in repo-root instructions for coding agents | ~445 words |
+| `VIDEO_CONTRIBUTOR_SCRIPT.md` | 6-minute Fedora screen-recording walkthrough | ~730 words |
+| `README.md` | This index and drop-in instructions | ~300 words |
 
 `ORCH_LOG.md` is the internal build log; do not copy it into a repo.
 
